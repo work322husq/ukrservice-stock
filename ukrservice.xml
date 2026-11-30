@@ -1474,7 +1474,7 @@
     <vendorCode>38823</vendorCode>
     <price>1113413.64</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-38932">
     <vendorCode>38932</vendorCode>
@@ -2044,7 +2044,7 @@
     <vendorCode>32769</vendorCode>
     <price>18820.00</price>
     <price_special>16999.00</price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="ukr-32770">
     <vendorCode>32770</vendorCode>
@@ -2560,7 +2560,7 @@
     <vendorCode>27162</vendorCode>
     <price>131036.68</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-25143">
     <vendorCode>25143</vendorCode>
@@ -3226,7 +3226,7 @@
     <vendorCode>92511</vendorCode>
     <price>36010.54</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-92515">
     <vendorCode>92515</vendorCode>
@@ -7792,7 +7792,7 @@
     <vendorCode>2826</vendorCode>
     <price>3224.39</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-2890">
     <vendorCode>2890</vendorCode>
@@ -8110,7 +8110,7 @@
     <vendorCode>3050</vendorCode>
     <price>7403.50</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="ukr-3093">
     <vendorCode>3093</vendorCode>
@@ -10096,7 +10096,7 @@
     <vendorCode>872581</vendorCode>
     <price>3270.18</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-870747">
     <vendorCode>870747</vendorCode>
@@ -10642,7 +10642,7 @@
     <vendorCode>870293</vendorCode>
     <price>1884.82</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="ukr-870300">
     <vendorCode>870300</vendorCode>
@@ -11152,7 +11152,7 @@
     <vendorCode>34160</vendorCode>
     <price>251305.60</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-34161">
     <vendorCode>34161</vendorCode>
