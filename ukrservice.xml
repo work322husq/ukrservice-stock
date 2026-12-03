@@ -1126,13 +1126,13 @@
     <vendorCode>39944</vendorCode>
     <price>6578.28</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-39945">
     <vendorCode>39945</vendorCode>
     <price>7590.49</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-39946">
     <vendorCode>39946</vendorCode>
@@ -1168,7 +1168,7 @@
     <vendorCode>39951</vendorCode>
     <price>13663.66</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="ukr-39964">
     <vendorCode>39964</vendorCode>
@@ -1324,7 +1324,7 @@
     <vendorCode>36469</vendorCode>
     <price>78928.57</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="ukr-36638">
     <vendorCode>36638</vendorCode>
@@ -1360,7 +1360,7 @@
     <vendorCode>37950</vendorCode>
     <price>56377.20</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="ukr-38071">
     <vendorCode>38071</vendorCode>
@@ -1474,13 +1474,13 @@
     <vendorCode>38823</vendorCode>
     <price>1113413.64</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="ukr-38932">
     <vendorCode>38932</vendorCode>
     <price>545468.00</price>
     <price_special>499999.00</price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="ukr-362004">
     <vendorCode>362004</vendorCode>
@@ -1540,7 +1540,7 @@
     <vendorCode>366795</vendorCode>
     <price>4027.02</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-366796">
     <vendorCode>366796</vendorCode>
@@ -2530,7 +2530,7 @@
     <vendorCode>27157</vendorCode>
     <price>48276.00</price>
     <price_special>42599.00</price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-27158">
     <vendorCode>27158</vendorCode>
@@ -3232,7 +3232,7 @@
     <vendorCode>92515</vendorCode>
     <price>38769.22</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="ukr-92008">
     <vendorCode>92008</vendorCode>
@@ -3310,7 +3310,7 @@
     <vendorCode>92433</vendorCode>
     <price>465816.37</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="ukr-92434">
     <vendorCode>92434</vendorCode>
@@ -8020,7 +8020,7 @@
     <vendorCode>2721</vendorCode>
     <price>1983.77</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-3205">
     <vendorCode>3205</vendorCode>
@@ -11128,7 +11128,7 @@
     <vendorCode>34115</vendorCode>
     <price>237564.44</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-34124">
     <vendorCode>34124</vendorCode>
@@ -11218,7 +11218,7 @@
     <vendorCode>34388</vendorCode>
     <price>319703.75</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="ukr-34054">
     <vendorCode>34054</vendorCode>
@@ -11410,7 +11410,7 @@
     <vendorCode>34703</vendorCode>
     <price>57386.76</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="ukr-54561">
     <vendorCode>54561</vendorCode>
