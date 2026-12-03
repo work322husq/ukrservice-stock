@@ -1874,13 +1874,13 @@
   </offer>
   <offer id="ukr-33595">
     <vendorCode>33595</vendorCode>
-    <price>139999.02</price>
+    <price>144999.00</price>
     <price_special></price_special>
     <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="ukr-33597">
     <vendorCode>33597</vendorCode>
-    <price>219999.00</price>
+    <price>239999.04</price>
     <price_special></price_special>
     <stock_quantity>0</stock_quantity>
   </offer>
@@ -5984,7 +5984,7 @@
   </offer>
   <offer id="ukr-19031">
     <vendorCode>19031</vendorCode>
-    <price>4500.00</price>
+    <price>4000.00</price>
     <price_special></price_special>
     <stock_quantity>0</stock_quantity>
   </offer>
