@@ -5876,8 +5876,8 @@
   </offer>
   <offer id="ukr-18666">
     <vendorCode>18666</vendorCode>
-    <price>30335.49</price>
-    <price_special></price_special>
+    <price>30335.00</price>
+    <price_special>28998.52</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-18667">
@@ -9968,19 +9968,19 @@
   </offer>
   <offer id="ukr-873282">
     <vendorCode>873282</vendorCode>
-    <price>2023.40</price>
+    <price>2199.00</price>
     <price_special></price_special>
     <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="ukr-873283">
     <vendorCode>873283</vendorCode>
-    <price>3541.69</price>
+    <price>3599.04</price>
     <price_special></price_special>
     <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="ukr-873284">
     <vendorCode>873284</vendorCode>
-    <price>5059.98</price>
+    <price>5099.04</price>
     <price_special></price_special>
     <stock_quantity>0</stock_quantity>
   </offer>
