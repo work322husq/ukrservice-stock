@@ -2024,8 +2024,8 @@
   </offer>
   <offer id="ukr-33610">
     <vendorCode>33610</vendorCode>
-    <price>11199.00</price>
-    <price_special></price_special>
+    <price>11699.00</price>
+    <price_special>11199.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-33664">
@@ -5624,8 +5624,8 @@
   </offer>
   <offer id="ukr-18875">
     <vendorCode>18875</vendorCode>
-    <price>5997.00</price>
-    <price_special></price_special>
+    <price>6456.00</price>
+    <price_special>5997.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-18876">
@@ -7808,14 +7808,14 @@
   </offer>
   <offer id="ukr-3733">
     <vendorCode>3733</vendorCode>
-    <price>3385.68</price>
-    <price_special></price_special>
+    <price>3699.00</price>
+    <price_special>3398.98</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-3735">
     <vendorCode>3735</vendorCode>
-    <price>6433.79</price>
-    <price_special></price_special>
+    <price>6699.00</price>
+    <price_special>6448.85</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-2280">
@@ -7862,7 +7862,7 @@
   </offer>
   <offer id="ukr-3737">
     <vendorCode>3737</vendorCode>
-    <price>1884.19</price>
+    <price>1999.02</price>
     <price_special></price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
@@ -9986,49 +9986,49 @@
   </offer>
   <offer id="ukr-873286">
     <vendorCode>873286</vendorCode>
-    <price>555.70</price>
+    <price>559.02</price>
     <price_special></price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-873287">
     <vendorCode>873287</vendorCode>
-    <price>1618.50</price>
+    <price>1649.04</price>
     <price_special></price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-873288">
     <vendorCode>873288</vendorCode>
-    <price>2731.96</price>
+    <price>2799.00</price>
     <price_special></price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-873289">
     <vendorCode>873289</vendorCode>
-    <price>4047.77</price>
+    <price>4099.02</price>
     <price_special></price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-873290">
     <vendorCode>873290</vendorCode>
-    <price>40.02</price>
+    <price>39.00</price>
     <price_special></price_special>
     <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="ukr-873291">
     <vendorCode>873291</vendorCode>
-    <price>40.02</price>
+    <price>39.00</price>
     <price_special></price_special>
     <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="ukr-873292">
     <vendorCode>873292</vendorCode>
-    <price>252.04</price>
+    <price>259.02</price>
     <price_special></price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-873293">
     <vendorCode>873293</vendorCode>
-    <price>252.04</price>
+    <price>259.02</price>
     <price_special></price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
