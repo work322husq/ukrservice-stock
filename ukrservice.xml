@@ -11988,4 +11988,172 @@
     <price_special></price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
+  <offer id="ukr-34175">
+    <vendorCode>SC9000E-II</vendorCode>
+    <price>54000.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-34569">
+    <vendorCode>SCD5500iS</vendorCode>
+    <price>89970.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-34676">
+    <vendorCode>SCD7500iS</vendorCode>
+    <price>111000.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-83113">
+    <vendorCode>EB800</vendorCode>
+    <price>9999.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227635">
+    <vendorCode>GPL-161</vendorCode>
+    <price>349.02</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227636">
+    <vendorCode>GPL-181</vendorCode>
+    <price>369.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227637">
+    <vendorCode>GPL-201</vendorCode>
+    <price>399.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227638">
+    <vendorCode>GWC-181</vendorCode>
+    <price>369.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227639">
+    <vendorCode>HK-1</vendorCode>
+    <price>399.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227641">
+    <vendorCode>SDI-H2-152</vendorCode>
+    <price>349.02</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227642">
+    <vendorCode>SDI-H2-202</vendorCode>
+    <price>369.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227645">
+    <vendorCode>SDI-L6-152</vendorCode>
+    <price>349.02</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227646">
+    <vendorCode>SDI-L6-202</vendorCode>
+    <price>369.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227649">
+    <vendorCode>SDR-H1-101</vendorCode>
+    <price>149.04</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227650">
+    <vendorCode>SDR-H2-151</vendorCode>
+    <price>169.02</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227651">
+    <vendorCode>SDR-H2-201</vendorCode>
+    <price>199.02</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227652">
+    <vendorCode>SDR-L3-101</vendorCode>
+    <price>149.04</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227653">
+    <vendorCode>SDR-L6-151</vendorCode>
+    <price>169.02</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227654">
+    <vendorCode>SDR-L6-201</vendorCode>
+    <price>199.02</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227655">
+    <vendorCode>TK-1</vendorCode>
+    <price>399.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227625">
+    <vendorCode>GMT-1-532</vendorCode>
+    <price>469.02</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227626">
+    <vendorCode>GMT-2-1025</vendorCode>
+    <price>459.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227628">
+    <vendorCode>GMT-2-825</vendorCode>
+    <price>399.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227629">
+    <vendorCode>GMT-3-1030</vendorCode>
+    <price>499.02</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227631">
+    <vendorCode>GMT-3-725</vendorCode>
+    <price>359.04</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227632">
+    <vendorCode>GMT-4-1028</vendorCode>
+    <price>569.04</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227633">
+    <vendorCode>GMT-4-528</vendorCode>
+    <price>349.02</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-227634">
+    <vendorCode>GMT-4-728</vendorCode>
+    <price>469.02</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
 </offers>
