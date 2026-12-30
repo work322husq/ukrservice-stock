@@ -12156,4 +12156,28 @@
     <price_special></price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
+  <offer id="ukr-30825">
+    <vendorCode>GTM MLC1</vendorCode>
+    <price>249.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-33874">
+    <vendorCode>GTM MLC5</vendorCode>
+    <price>1199.04</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-37133">
+    <vendorCode>SCY-7BX</vendorCode>
+    <price>11437.48</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="ukr-873281">
+    <vendorCode>BY433E</vendorCode>
+    <price>1199.04</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
 </offers>
