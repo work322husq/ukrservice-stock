@@ -232,7 +232,7 @@
     <vendorCode>36083</vendorCode>
     <price>43523.38</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="ukr-36207">
     <vendorCode>36207</vendorCode>
@@ -2506,7 +2506,7 @@
     <vendorCode>27371</vendorCode>
     <price>11101.53</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="ukr-27456">
     <vendorCode>27456</vendorCode>
